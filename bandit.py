@@ -135,7 +135,7 @@ def OnePlay(numplay, strategies, mab, change=False):
     return myaccounts / numplay
 
 
-def MultiMABTester(n, strategyClasses, change=False, numplay=300):
+def MultiMABTester(n, strategyClasses, change=False, numplay=1000):
     ''' n 回のゲーム（1ゲームは numplay 回引く）を行い，
     各戦略の当たり確率を，(戦略の数+1) x n の ndarray として返す。最後の行は MaxStrategy の結果。'''
     ret = np.zeros((len(strategyClasses) + 1, 0))
